@@ -16,7 +16,7 @@ function App() {
         </ul>
       </nav>
 
-      {/* Hero Section */}
+      {/* Hero */}
       <div className="hero">
         <h1>Hi, I'm Omar 👋</h1>
         <p>Frontend Developer building modern websites & systems</p>
@@ -29,30 +29,27 @@ function App() {
 
       {/* Projects */}
       <div className="projects">
-        <h2>My Projects</h2>
+  <h2>My Projects</h2>
 
-        <div className="projects-grid">
+  <div className="projects-grid">
 
-          <div className="card">
-            <h3>Gym Tracker</h3>
-            <p>Track workouts, progress, and calories</p>
-            <button>Live Demo</button>
-          </div>
+    <div className="card">
+      <h3>Freelancer Dashboard</h3>
+      <p>Coming Soon - Full client & task management system</p>
+    </div>
 
-          <div className="card">
-            <h3>Freelancer Dashboard</h3>
-            <p>Manage clients, tasks, and income</p>
-            <button>Live Demo</button>
-          </div>
+    <div className="card">
+      <h3>Gym Tracker</h3>
+      <p>Coming Soon - Track workouts and calories</p>
+    </div>
 
-          <div className="card">
-            <h3>AI Landing Page</h3>
-            <p>Generate landing pages instantly</p>
-            <button>Live Demo</button>
-          </div>
+    <div className="card">
+      <h3>Business Landing Page</h3>
+      <p>Coming Soon - High-converting modern website</p>
+    </div>
 
-        </div>
-      </div>
+  </div>
+</div>
 
       {/* About */}
       <div className="about">
@@ -74,6 +71,22 @@ function App() {
           <span>JavaScript</span>
           <span>React</span>
           <span>Responsive Design</span>
+        </div>
+      </div>
+
+      {/* Contact */}
+      <div className="contact">
+        <h2>Contact Me</h2>
+        <p>Ready to work together? Let's talk 👇</p>
+
+        <div className="contact-buttons">
+          <a href="mailto:oe697158@gmail.com">
+            <button>Email Me</button>
+          </a>
+
+          <a href="https://wa.me/201033999829" target="_blank">
+            <button>WhatsApp</button>
+          </a>
         </div>
       </div>
 
